@@ -4,7 +4,7 @@ inputs:
   PYTHON_VERSION:
     description: The version of Python to use
     required: true
-    default: 3.6
+    default: 3.11
   RUN_UNIT_TESTS:
     description: Set to true to run unit tests
     required: false
